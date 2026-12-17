@@ -1,0 +1,5 @@
+SCORING SYSTEM
+
+Track player performance.
+Award points for completing objectives.
+Display the final score.
