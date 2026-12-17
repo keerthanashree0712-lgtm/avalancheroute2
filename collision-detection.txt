@@ -1,0 +1,5 @@
+COLLISION DETECTION
+
+Detect contact between game objects.
+Identify collisions with obstacles.
+Manage player interactions.
