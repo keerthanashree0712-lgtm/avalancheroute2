@@ -1,0 +1,7 @@
+BUG TRACKING
+
+Identify gameplay issues.
+Record errors.
+Document reproduction steps.
+Apply fixes.
+Test updated features.
