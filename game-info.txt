@@ -1,0 +1,6 @@
+AVALANCHER ROUTE GAME
+
+Game Type: 2D Game
+Platform: Web Browser
+Genre: Adventure and Survival
+Objective: Navigate routes and overcome challenges.
