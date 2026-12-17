@@ -1,0 +1,4 @@
+POWER-UP SYSTEM
+
+Power-ups can improve player abilities.
+They can provide additional gameplay advantages.
