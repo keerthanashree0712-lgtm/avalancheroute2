@@ -1,0 +1,5 @@
+PROJECT SUMMARY
+
+Avalancher Route Game is a 2D game project.
+It focuses on route navigation, player movement,
+environmental challenges and survival gameplay.
