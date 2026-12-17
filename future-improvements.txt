@@ -1,0 +1,7 @@
+FUTURE IMPROVEMENTS
+
+Add new routes.
+Improve graphics.
+Introduce new obstacles.
+Improve player animations.
+Enhance gameplay.
