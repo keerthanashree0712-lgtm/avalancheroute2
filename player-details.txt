@@ -1,0 +1,5 @@
+PLAYER DETAILS
+
+The player controls the main character.
+Movement is essential for completing routes.
+Players must avoid dangerous situations.
