@@ -1,0 +1,5 @@
+PROJECT CREDITS
+
+Project: Avalancher Route Game
+Category: 2D Game Development
+Purpose: Educational Project
