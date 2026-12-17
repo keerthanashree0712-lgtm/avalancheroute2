@@ -1,0 +1,5 @@
+OBSTACLE DETAILS
+
+Obstacles create challenges.
+Players must avoid dangerous objects.
+Obstacle placement makes routes interesting.
