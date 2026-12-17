@@ -1,0 +1,5 @@
+ROUTE DESIGN
+
+The game focuses on route navigation.
+Players must follow the available paths.
+Different routes can provide unique challenges.
