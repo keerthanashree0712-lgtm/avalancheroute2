@@ -1,0 +1,7 @@
+GAME FEATURES
+
+Interactive gameplay.
+Route navigation.
+Player movement.
+Obstacles and challenges.
+Level progression.
