@@ -1,0 +1,6 @@
+GAME RULES
+
+Follow the designated route.
+Avoid dangerous obstacles.
+Control the player carefully.
+Complete the game objectives.
