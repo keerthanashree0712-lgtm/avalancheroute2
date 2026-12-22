@@ -1,0 +1,4 @@
+SNOW TERRAIN
+
+The game environment represents a snowy landscape.
+Terrain design creates an interesting adventure.
