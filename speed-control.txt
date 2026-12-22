@@ -1,0 +1,4 @@
+SPEED CONTROL
+
+Player speed affects movement.
+Smooth movement improves gameplay.
